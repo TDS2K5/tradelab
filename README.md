@@ -1,5 +1,5 @@
 ![tradelab.png](static/tl-dark.png)
 
-## TradeLab is a platform to simulate stock trading in a virtual environment.
+# TradeLab is a platform to simulate stock trading in a virtual environment.
 
-#### Useful for students and beginners who want to learn about stock market operations without risking real money.
+## Useful for students and beginners who want to learn about stock market operations without risking real money.
