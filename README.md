@@ -1,4 +1,4 @@
-![tradelab.png](static/tl-light.png)
+![tradelab.png](static/tl-dark.png)
 
 ## TradeLab is a platform to simulate stock trading in a virtual environment.
 
